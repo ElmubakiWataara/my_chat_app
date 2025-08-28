@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"mychatapp-380bc","appId":"1:102969764664:android:af9615721ed5b8c310afcd","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"mychatapp-380bc","configurations":{"android":"1:102969764664:android:af9615721ed5b8c310afcd","web":"1:102969764664:web:fbc9da070c799f1d10afcd"}}}}}}
