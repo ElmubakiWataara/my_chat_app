@@ -28,7 +28,7 @@ class MyApp extends StatelessWidget {
       title: "FlutterChatApp",
       theme: ThemeData().copyWith(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: Color.fromARGB(255, 62, 17, 117),
+          seedColor: Color.fromARGB(255, 62, 17, 118),
         ),
       ),
       home: StreamBuilder(
